@@ -41,6 +41,7 @@ Her technical writing rides one axis: paper-abstract on one end, magazine-expos√
 - references/humanizer.md: the full blader/humanizer skill, verbatim (MIT, v2.7.0). The deep source behind the humanize pass; consult it when a draft needs the full pattern catalog rather than the house digest. Mine it for patterns only; its own workflow and deliverables sections are superseded by this skill's pass model.
 - references/worked-example.md: one paragraph taken through all three passes, annotated. Read it to learn what each pass does and does not do. (The PR worked example moved to the pr-body skill.)
 - references/exemplars.md: her prose, quoted verbatim and annotated.
+- references/sup-713-ticket-reply.md: calibration pair for an internal ticket reply to a colleague's proposed fix: Claude's draft, her edit, and the rulings from the diff (agree first, first person in the thread, numbers only where they feed a decision, each item ending on "we need to decide").
 - references/editorial-sense.md: the editor's questions, the reader contract, what to cut.
 - references/conversational-register.md: prose-mode cadence for thought-dump sessions (folded from the retired dance skill).
 

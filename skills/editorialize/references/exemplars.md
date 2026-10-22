@@ -79,6 +79,23 @@ A single piece slides along the dial; a paragraph of flat exposition can end on 
 - Dosage: one idiom ("drive the bus") in an otherwise plain reflection. Earnest, but the earnestness is stated once and not dwelt on.
 - Move: self-aware opener, idiom dropped in passing, the honesty undercut before it gets precious.
 
+## Ticket replies (internal threads)
+
+### Answering a colleague's proposed fix (her edit of the SUP-713 reply, 2026-10-22)
+
+> **3. Considerations**
+>
+> I agree the proposed fix to add fallbacks for the VP tokens. We can defintiely make these changes, but the following need to be decided on before I can solidify the logic.
+>
+> 1. A job function key that works the same as bare President prevents the functional words from matching functions. GDU treats `president` as a role word, and role words outrank area words, so "President Marketing" is labeled General Management, not Marketing. A `vp` key with the same weight would do the same to "VP Marketing", which contradicts previous feedback from Jaquline and her team. Moving it to the last-resort tier introduces antoher issue: it would tie with the other last-resort words (product, law, account, technology), and General management wins every tie, so "VP Product" would flip from Product management. The fix has to be a fallback in the resolver instead of a keyword: when nothing else in the title assigns a function and the title has a VP token, return General management.
+> 2. A plain `vp` match also catches AVPs, since "Assistant Vice President" normalizes to `assistant vp`. We'd need to expand our subsitution logic to exclude these AVP titles. If we create this plain catch, we need to decide on titles excluded on purpose: by default the fallback would label VP of Growth as General management, opposite our previous decision on this.
+> 3. Banks. At a bank, Vice President is a mid-level rank, not someone running a business, and labeling can't see the employer, so every bank VP with no function word would show up in General management searches. A loose estimate indicates 19% (118K) of the 608K people with a bare VP title in GDU work in banking. We need to decide whether that's acceptable until we're able to support industry-aware labeling.
+> 4. Some VP titles name functions we just don't have a keywords for yet: Development, Construction, Events, Philanthropy. We need to decide if those deserve their own keywords before a fallback absorbs them as General management.
+
+- Rhythm: a two-sentence lead-in that agrees, commits, and hinges on "but" into the list. Each item runs mechanism, then consequence, then a short "We need to decide…" close. The decision is always the last sentence, so the reader's eye lands on the open question every time.
+- Dosage: zero ornament. The texture is the stance (agreement, ownership, "we") and the stakeholder citation, not the diction. Numbers are kept only where they feed a decision.
+- Move: first person in a two-party thread ("you're right", "I agree", "we"); literal verbs ("prevents… from matching", "introduces antoher issue") in place of the draft's "win" and "save"; the system named as the actor ("GDU treats"); a consequence tied to prior customer feedback by name; an interim frame ("until we're able to support industry-aware labeling") that names what would retire the compromise. The full draft, her edit, and the rulings from the diff are in sup-713-ticket-reply.md.
+
 ## Headline and deck voice
 
 > Digital gardening in the twilight of human prose

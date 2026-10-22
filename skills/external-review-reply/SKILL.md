@@ -98,6 +98,7 @@ knows). "MixRank vs Crunchbase" means LINKEDIN-typed vs CRUNCHBASE-typed claims.
 | Explaining a count discrepancy in prose | Derive each candidate set by script; cardinalities or it didn't happen |
 | One combined "fix + judgment" deliverable | Mechanical exports ship now; judgment calls (taxonomy changes) get their own PR/round |
 | Publishing anything on plan approval | Draft + stage only; VV reviews every outward artifact, every time |
+| Answering a colleague's proposed fix in a ticket thread with the agentless doc format, as a list of conflicts | The agentless rule is for circulated docs. In a Linear thread: agree with the fix, own the build in first person, end each item on "we need to decide", keep numbers that feed a decision, don't hand the call to the customer by @-mention (editorialize `references/sup-713-ticket-reply.md`) |
 
 ## Decisions Workbook (when the reply is a sheet of asks)
 
