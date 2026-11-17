@@ -14,7 +14,7 @@ Characters follow the typography skill: curly quotes, real dashes and ellipses, 
 
 ## The title
 
-`[TICKET-n] Title Case Description`: the ticket in square brackets first, then a title-case noun phrase naming the change, no conventional-commit prefix, no trailing ticket or parenthetical. `[DAT-68] Headcount Vote for Allowlisted Organizations`, not `feat(label): headcount vote for allowlisted organizations (DAT-68)`. Commit messages keep their own convention; the title is the reviewer-facing name (ruled 2026-09-22 on #602). Two tickets join with a slash inside one bracket, `[SUP-420/SUP-539]`.
+`[TICKET-n] Title Case Description`: the ticket in square brackets first, then a title-case noun phrase naming the change, no conventional-commit prefix, no trailing ticket or parenthetical. `[DAT-68] Headcount Vote for Allowlisted Organizations`, not `feat(label): headcount vote for allowlisted organizations (DAT-68)`. Commit messages keep their own convention; the title is the reviewer-facing name (ruled 2026-09-22 on #602). Two tickets join with a slash inside one bracket, `[SUP-420/SUP-539]`. A docs or tooling PR with no ticket takes `[DOCS]` in the brackets instead of opening one (ruled 2026-11-13).
 
 ## The skeleton, in order
 
