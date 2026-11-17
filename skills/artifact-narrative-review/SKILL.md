@@ -112,6 +112,18 @@ Timeline and before/after pages add these. Seed: Six Months of GDU Labels, 2026-
 - **Carousels are bare feature frames.** No heading or prose; the change first (subject, large arrow, result), centered against the card it serves, highlighting the matching mark in that card.
 - **Scroll-driven Before/Today needs smoothing.** Hysteresis between the two thresholds, each figure locked to its taller state's height, a crossfade for re-rendered figures, a click that pins the reader's choice, and a flip that starts early.
 
+Explorer pages (numbers cards, an interactive tree or graph, takeaways) add these. Seed: HelloSky Hierarchy, 2026-10-27; its iterations and the text-versus-interaction tally are in references/worked-example-hellosky-hierarchy.md.
+
+- **A caption that explains a bar is a missing example.** Put one real record per row beside the bars and cycle it with the row highlighted: a real chain for each depth, a real parent's children lit by status, one raw entry with the active field highlighted. Card subtitles shrink to the unit ("Share of 12,448 tree entries by `depth`").
+- **One motion at a time.** Several cards cycling at once overwhelmed her. The card nearest the window's middle cycles (2.8 s); the rest run at half speed, staggered; hover or focus pauses a card; reduced motion stops all of it.
+- **Overlapping subsets are a funnel, not peer bars.** Three bars where one is a subset of another read as confusing. Indent the steps (all, with an id, found, still held), share of the first, and let each step's example be one that stops there.
+- **Expanders sit mid-row.** "ABC +N XYZ", and on a row centered on a focus, a pill on each side of it. A pill at the row's end hides that the row continues.
+- **Open to the depth the card promised.** A card that names a depth-5 tree must open to depth 5: expand the deepest branch on arrival and zoom to fit the open rows.
+- **Every jump leaves a way back, on screen.** A jump from a card into the explorer scrolls so the explorer and a "Back to <section>" button are both in view; the return flashes the origin.
+- **Takeaways come after the explorer, as an outline.** A numbered list of Title Case headings over one-fact bullets reads better than cards, and belongs after the reader has explored.
+- **No working names, one-line lede.** The opener names the source in the reader's words ("HelloSky’s sample export") and stops; a codename from the thread or a lede explaining what each section does reads as generated.
+- **Every claim is a number the page computes.** A sentence like "no cycles" or "every acquisition is completed" gets its own query, even when it is true.
+
 ### 5. Voice and style pass
 
 Follow `editorialize` and `pr-body` as loaded. Common tells inside artifacts:
@@ -127,6 +139,7 @@ Follow `editorialize` and `pr-body` as loaded. Common tells inside artifacts:
 - **Private-notebook references.** Source notes like "from this ticket’s working notes" point a shared artifact at the workpod. Name the method, not the notebook (see the workpod-never-cited-outward memory).
 - **Two vocabularies for one concept.** If both systems group keys into bands, both say "band"; keep the value names (Band 3, ROLE) as the distinguishing layer.
 - **Text volume.** If the first full version reads as two to three times too much prose, run the copy pass (5b) before polishing sentences; polish on a shape that is mostly redundant is wasted.
+- **Word count is the wrong gauge.** On HelloSky Hierarchy the total prose barely moved (about 585 words to 580) while the page got far better: the lede went from 44 words to 7, paragraphs became one-fact bullets, and the meaning moved from captions into 23 cycling examples. Judge where the text sits and what it does, not how much there is.
 
 ### 5b. Copy pass: sharpen, don't strip
 
