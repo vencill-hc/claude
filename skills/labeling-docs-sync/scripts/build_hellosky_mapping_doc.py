@@ -1,12 +1,12 @@
 """Build the HelloSky-to-Nova industry mapping workbook: HelloSky sectors to Nova industries, for client sign-off.
 
 Four tabs: the target-taxonomy statement, the settled mappings (sectors copied verbatim from the Crunchbase or
-LinkedIn table), the open mappings (sectors with a row in rulings.csv, the ruling as the recommendation, and a
+LinkedIn table), the open mappings (sectors with a recorded decision, that decision as the recommendation, and a
 client decision column), and the exception report (sectors that map to no Nova industry).
 
 Sources: HELLOSKY_TO_UNIVERSE_INDUSTRIES and the vendor tables from `industry_mappings.py` on origin/main (the
 module imports only Enum, so it is read with `git show` and no checkout is touched); the sector vocabulary from
-local psql `reference_data`; rulings and reasons from the CSVs under `DAT107`.
+local psql `reference_data`; decisions and reasons from the CSVs under `DAT107`.
 
   uv run --with openpyxl python3 -I <this file> <out.xlsx>
 """
@@ -103,7 +103,8 @@ def main(out):
             continue
         rec = labels(hs.get(s, [])) if ruling["ruling"] != "defer" else "Deferred"
         p = proposed.get(s, {})
-        same = split(p.get("labels", "")) == split(ruling["du_labels"])  # labels match the proposal, so the proposal's reason applies
+        # labels match the proposal, so the proposal's reason applies
+        same = split(p.get("labels", "")) == split(ruling["du_labels"])
         reason = review.get(s) or (p.get("reason", "") if same else "") or ruling["note"]
         reason = reason.replace("your ", "the ").replace("Your ", "The ")
         if not reason or reason.startswith("review "):
