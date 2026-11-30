@@ -178,7 +178,12 @@ After: "## Not Sorted"; "01_2026.ledger: not sorted"
 
 ## Day-month dates
 
-Appended 2026-10-06, flagged on the DAT-75 PR body. "1 October" and "6 October" read as British or as a log line; she writes month first with an ordinal day, which reads more naturally. Add the year with a comma when it matters: "October 1st, 2026". Ordinals stay on the baseline, never superscripted (typography). ISO dates (2026-10-01) are fine where the content is data: file names, SQL, tables of runs, workpod logs.
+Appended 2026-10-06, flagged on the DAT-75 PR body; revised 2026-11-30 on the HelloSky Scope Comparison artifact. "1 October", "6 October", "30 Nov" and "19 Oct" read as British, as a log line, or wrong. Every date a reader sees is month first, month name in full, in one of two forms:
 
-Before: "the 1,000th organization on each measure on 1 October"; "Counted over every organization on 6 October."
-After: "the 1,000th organization on each measure on October 1st"; "Counted over every organization on October 6th."
+- With the year: American standard, no ordinal: "November 30, 2026".
+- Standalone, without the year: ordinal day, superscripted: "October 28<sup>th</sup>". In HTML, docs and artifacts the suffix is a real superscript (`<sup>th</sup>`); in chat and plain Markdown, where superscript is unavailable, it stays on the baseline ("October 28th").
+
+This holds in prose, headings, tables, charts and artifacts, short table cells included. Ranges follow the same forms ("October 19<sup>th</sup> to November 24<sup>th</sup>"; "October 19 to November 24, 2026"). The October ruling that ordinals stay on the baseline is superseded where superscript is available. ISO dates (2026-10-01) stay only where the content is data a tool reads: file names, SQL, code, workpod logs.
+
+Before: "the 1,000th organization on each measure on 1 October"; "Counted over every organization on 6 October."; "Moved to 7 Dec on 25 Nov"
+After: "the 1,000th organization on each measure on October 1<sup>st</sup>"; "Counted over every organization on October 6, 2026."; "Moved to December 7<sup>th</sup> on November 25<sup>th</sup>"
