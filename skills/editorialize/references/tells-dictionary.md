@@ -403,5 +403,5 @@ Means: to hold and move something; figuratively, to have or convey.
 Misuse: one verb standing in for has, contains, holds a value, is labeled, gives, states and records, so the reader cannot tell whether a field holds a value, a record is labeled, or a document states something. It spreads into captions, tooltips and table cells.
 Instead: the specific relation: has, contains, holds, is labeled, gives, states, records. No carve-outs in the pattern; literal and technical uses ("carrying amount") are kept by hand.
 
-Before: "Every revenue period carried the label 'Egon Zehnder delivery workbook'."
-After: "Every revenue period was labeled 'Egon Zehnder delivery workbook'."
+Before: "Every revenue period carried the label 'client delivery workbook'."
+After: "Every revenue period was labeled 'client delivery workbook'."
