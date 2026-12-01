@@ -395,7 +395,7 @@ Before: "This ticket ports the crawler and lands it as the source of the ingesti
 After: "This ticket ports the crawler and makes it the source of the ingestion job."
 
 ## carries
-status: active · added: 2026-12-01 · source: VV, on the HelloSky Scope Comparison artifact ("carries a date", "carried the label", "a field carrying the same information")
+status: active · added: 2026-12-01 · source: VV ("carries a date", "carried the label", "a field carrying the same information")
 also: carry, carried, carrying
 pattern: `\bcarr(?:y|ies|ied|ying)\b`
 
